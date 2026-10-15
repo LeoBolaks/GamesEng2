@@ -1,0 +1,27 @@
+{
+  "tests": 3,
+  "name": "AllTests",
+  "testsuites": [
+    {
+      "name": "DiscountFixture",
+      "tests": 3,
+      "testsuite": [
+        {
+          "name": "WorkedExample_CouponAlone",
+          "file": "C:\/Users\/gameuser\/Desktop\/Games Engineering\/GamesENGIIassignments\/C00299368\/LabNN\/Lab06\/test\/lab06_tests.cpp",
+          "line": 20
+        },
+        {
+          "name": "PredicateCoverage_FalseRow",
+          "file": "C:\/Users\/gameuser\/Desktop\/Games Engineering\/GamesENGIIassignments\/C00299368\/LabNN\/Lab06\/test\/lab06_tests.cpp",
+          "line": 26
+        },
+        {
+          "name": "ClauseCoverage_Rows",
+          "file": "C:\/Users\/gameuser\/Desktop\/Games Engineering\/GamesENGIIassignments\/C00299368\/LabNN\/Lab06\/test\/lab06_tests.cpp",
+          "line": 33
+        }
+      ]
+    }
+  ]
+}

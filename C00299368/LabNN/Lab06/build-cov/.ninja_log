@@ -1,0 +1,11 @@
+# ninja log v7
+14	304	8137699854242409	CMakeFiles/discount.dir/src/discount.cpp.obj	202730621639892d
+305	513	8137699857154312	libdiscount.a	4f45c4e7f45e6a56
+21	959	8137699854304481	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.obj	aefcac4704feb1ec
+29	1079	8137699854335721	CMakeFiles/lab06_tests.dir/test/lab06_tests.cpp.obj	c2bcf4363fd107fb
+5	6753	8137699854162336	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.obj	89a5d3a3f20baf60
+6755	7028	8137699921653004	lib/libgtest.a	2dcec27ea8478b8d
+7028	7204	8137699924319149	lib/libgtest_main.a	7acfdd8e9515dae0
+7204	7938	8137699933363588	lab06_tests.exe	8d9ad6b19c401d8c
+7204	7938	8137699933363588	lab06_tests[1]_tests.cmake	8d9ad6b19c401d8c
+7204	7938	8137699933363588	C:/Users/gameuser/Desktop/Games Engineering/GamesENGIIassignments/C00299368/LabNN/Lab06/build-cov/lab06_tests[1]_tests.cmake	8d9ad6b19c401d8c
